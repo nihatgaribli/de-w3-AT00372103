@@ -1,0 +1,11 @@
+# Raw data and the database are generated from the student ID and are not uploaded.
+data/
+*.duckdb
+*.duckdb.wal
+
+# Personal study notes for the oral defense
+DEFENSE_NOTES.md
+
+__pycache__/
+*.pyc
+.venv/
