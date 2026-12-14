@@ -10,6 +10,7 @@ $env:PYTHONIOENCODING = "utf-8"
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 Write-Host "whoami : $(whoami)"
 Write-Host "date   : $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
+Write-Host "Ad     : Nihat Garibli (M656a)"
 Write-Host "ID     : $Id"
 Write-Host ("-" * 60)
 switch ($Step) {
