@@ -1,0 +1,47 @@
+erDiagram
+    dim_date ||--o{ fact_event : "date_key"
+    dim_person ||--o{ fact_event : "person_sk"
+    dim_item ||--o{ fact_event : "item_key"
+    dim_branch ||--o{ fact_event : "branch_key"
+
+    fact_event {
+        INTEGER event_id PK
+        INTEGER date_key FK
+        INTEGER person_sk FK
+        INTEGER item_key FK
+        INTEGER branch_key FK
+        SMALLINT quantity "CHECK 1..4"
+        DECIMAL unit_price
+        DECIMAL revenue "quantity x price"
+    }
+    dim_date {
+        INTEGER date_key PK "yyyymmdd"
+        DATE full_date UK
+        SMALLINT year
+        TINYINT quarter
+        TINYINT month
+        TINYINT day
+        TINYINT iso_weekday
+        BOOLEAN is_weekend
+    }
+    dim_person {
+        INTEGER person_sk PK "surrogate, one per version"
+        INTEGER person_id "natural key"
+        VARCHAR name
+        VARCHAR branch
+        VARCHAR plan "standart | premium"
+        DATE valid_from
+        DATE valid_to "exclusive, 9999-12-31 = current"
+        BOOLEAN is_current
+    }
+    dim_item {
+        INTEGER item_key PK "surrogate"
+        INTEGER item_id UK "natural key"
+        VARCHAR title
+        VARCHAR category "A | B | C | D"
+        DECIMAL price
+    }
+    dim_branch {
+        INTEGER branch_key PK "surrogate"
+        VARCHAR branch_name UK
+    }
