@@ -1,14 +1,8 @@
 # Süni intellektdən istifadə
 
-Bu işdə **Claude** (Anthropic, Claude Code) köməkçi kimi istifadə olunub.
+İşdə köməkçi alət kimi **Claude** (Anthropic) istifadə olunub:
+- DDL-in, yükləmə kodunun və SQL sorğularının ilk variantının yazılmasında və hesabat şablonunun hazırlanmasında;
+- dizayn qərarlarını (dənəvərlik, surroqat açar, SCD tipi, `DENSE_RANK`) müzakirə etmək üçün;
+- skriptlərin işə salınmasının və ekran görüntülərinin avtomatlaşdırılmasında.
 
-**Harada və necə:**
-- `schema.sql`, `schema.mmd`, `src/` (yükləmə, SCD 2, sorğuların icrası, injection nümayişi) və `queries/` qovluğundakı SQL sorğularının ilkin variantı Claude ilə yazılıb.
-- `REPORT.md` və `DECISIONS.md` `src/report.py` ilə avtomatik yaranır; şablon Claude ilə hazırlanıb, rəqəmlər skript tərəfindən mənim bazamdan hesablanır.
-- Dizayn qərarları (dənəvərlik, surroqat açar, SCD tipi, DENSE_RANK seçimi) Claude ilə müzakirə olunub və `DECISIONS.md`-də əsaslandırılıb.
-
-**Mən nə etdim:**
-- Datanı öz ID-mlə yaratdım, bazanı öz kompüterimdə qurdum və nəticələri yoxladım.
-- Ulduz sxemini kağızda əl ilə çəkdim (`schema_hand_drawn.jpg`).
-- Hər sorğunu oxudum və izah edə bilirəm: CTE, `DENSE_RANK` + `QUALIFY`, `LAG`, `NOT EXISTS` ilə anti-join, SCD 2-nin necə işlədiyi və SQL injection-un niyə parametrli sorğu ilə işləmədiyi.
-- Ekran görüntüləri mənim kompüterimdə, mənim terminalımda skriptlər işə salınarkən çəkilib (Claude-un köməyi ilə).
+Data öz ID-mlə yaradılıb, baza mənim kompüterimdə qurulub, rəqəmlər skriptlə hesablanır. Ulduz sxemini kağızda əl ilə çəkmişəm. Sorğuları oxuyub yoxlamışam və hər birini izah edə bilirəm.
