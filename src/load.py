@@ -2,13 +2,14 @@
 
 Every statement that takes a value (file path, date) is parameterised
 (`:name` placeholders); nothing is glued into SQL strings.
-Order: staging -> dim_date -> dim_branch -> dim_item -> dim_person -> fact_event.
+Order: staging -> dim_date -> dim_branch -> dim_item -> dim_person (+ SCD2) -> fact_event.
 """
 import sys
 
 from sqlalchemy import text
 
 import db
+import scd2
 
 STAGE_DDL = """
 CREATE TABLE stg_people  (person_id INTEGER, name VARCHAR, branch VARCHAR, plan VARCHAR);
@@ -83,7 +84,7 @@ def main(sid: int) -> dict:
         load_staging(conn, sid)
         start, end = load_dim_date(conn)
         load_dimensions(conn)
-        scd_stats = {}
+        scd_stats = scd2.apply_changes(conn)
         load_fact(conn)
         staged = {n: conn.execute(text(f"SELECT COUNT(*) FROM stg_{n}")).scalar()
                   for n in ["people", "items", "events", "changes"]}
