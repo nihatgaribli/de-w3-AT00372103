@@ -12,7 +12,7 @@ function Show-Header {
     Write-Host ("-" * 60)
     Write-Host "whoami : $(whoami)"
     Write-Host "date   : $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
-    Write-Host "Ad     : Nihat Garibli (M656a)"
+    Write-Host "Ad     : Nihat Garibli (M656a4)"
     Write-Host "ID     : AT00372103 (generator: $Id)"
     Write-Host ("-" * 60)
 }

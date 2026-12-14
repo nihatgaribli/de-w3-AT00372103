@@ -1,6 +1,6 @@
 # de-w3 — Həftə 3: ulduz sxemi və analitik SQL
 
-Python ilə Data Mühəndisliyi · AzTU · M656a · Baza: DuckDB
+Python ilə Data Mühəndisliyi · AzTU · M656a4 · Baza: DuckDB
 
 ## İşə salmaq
 

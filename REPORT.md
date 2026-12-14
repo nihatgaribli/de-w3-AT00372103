@@ -1,6 +1,6 @@
 # Həftə 3 — Ulduz sxemi və analitik SQL (ID 372103)
 
-**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a4 · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
 
 Data `python gen_w3.py 372103` ilə yaradılıb. Generatorun çıxışı:
 

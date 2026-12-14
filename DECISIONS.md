@@ -1,6 +1,6 @@
 # Qərar jurnalı (ID 372103)
 
-**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a4 · **Tələbə ID:** AT00372103 (generatora verilən ədəd: 372103)
 
 ## 1. Dənəvərlik: bir sətir = bir qeydiyyat hadisəsi
 - **Qərar:** `fact_event`-in hər sətri generatorun bir `event` sətridir (25000 sətir).
