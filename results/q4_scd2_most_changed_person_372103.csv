@@ -1,0 +1,4 @@
+person_sk,person_id,name,branch,plan,valid_from,valid_to,is_current
+29,29,tələbə_29,Binəqədi,premium,2026-01-01,2026-08-01,False
+821,29,tələbə_29,Yasamal,standart,2026-08-01,2026-11-01,False
+838,29,tələbə_29,Yasamal,premium,2026-11-01,9999-12-31,True

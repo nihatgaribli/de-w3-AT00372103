@@ -68,7 +68,7 @@ def build_report(d: dict) -> str:
                   "dəyişmədi; PostgreSQL-də eyni indekslər nested-loop/index scan seçimini dəyişə bilərdi.")
     return f"""# Həftə 3 — Ulduz sxemi və analitik SQL (ID {sid})
 
-**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** {sid}
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** AT00372103 (generatora verilən ədəd: {sid})
 
 Data `python gen_w3.py {sid}` ilə yaradılıb. Generatorun çıxışı:
 
@@ -205,7 +205,7 @@ def build_decisions(d: dict) -> str:
     s = L["scd"]
     return f"""# Qərar jurnalı (ID {sid})
 
-**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** {sid}
+**Ad, soyad:** Nihat Garibli · **Qrup:** M656a · **Tələbə ID:** AT00372103 (generatora verilən ədəd: {sid})
 
 ## 1. Dənəvərlik: bir sətir = bir {event} hadisəsi
 - **Qərar:** `fact_event`-in hər sətri generatorun bir `event` sətridir ({L['counts']['fact_event']} sətir).
